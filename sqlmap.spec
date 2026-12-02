@@ -7,7 +7,7 @@
 
 Name:           sqlmap
 Version:        1.2.12
-Release:        1
+Release:        2
 Summary:        Automatic SQL injection and database takeover tool
 Group:          Security
 License:        GPL
